@@ -2,6 +2,7 @@ package com.ra.ptit_cntt2_it210_ss6_ktdg.config;
 
 import nz.net.ultraq.thymeleaf.layoutdialect.LayoutDialect;
 import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.servlet.config.annotation.EnableWebMvc;
@@ -13,7 +14,7 @@ import org.thymeleaf.templatemode.TemplateMode;
 
 @Configuration
 @EnableWebMvc
-@RequestMapping("com.ra.ptit_cntt2_it210_ss6_ktdg")
+@ComponentScan(basePackages = "com.ra.ptit_cntt2_it210_ss6_ktdg")
 public class WebConfig {
     @Bean
     public SpringResourceTemplateResolver springResourceTemplateResolver() {
